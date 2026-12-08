@@ -16,13 +16,10 @@ permalink: /
 > Les guides pour prendre en main ce template sont sur le
 > [site de documentation du MakerSpace](https://doc.makerspace-amiens.fr/workshops/methodologie-de-projet/).
 
-# Nom du projet
+# Machine That Draws
 
-{: .a_modifier }
-> Remplacez le titre ci-dessus et le texte ci-dessous par une présentation de votre projet.
-
-Décrivez ici en quelques lignes l'objectif de votre projet. Quel est son but ?
-À qui est-il destiné ? Quel problème cherche-t-il à résoudre ?
+Etudiantes en 2ème année de cycle pré-ingenieur au sein de UniLaSalle Amiens, nous avons pour projet de concevoir une  machine capable, à travers un logiciel, de dessiner parfaitement l'image qu'on lui transmet.
+Cette documentation est donc destinée à toute personne souhaitant reproduire la même machine de son côté en ayant ou pas des bases en conception.
 
 [Notre repo GitHub]({{ site.gh_edit_repository }}){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Notre projet sur Onshape](https://cad.onshape.com/){: .btn .fs-5 .mb-4 .mb-md-0 }
